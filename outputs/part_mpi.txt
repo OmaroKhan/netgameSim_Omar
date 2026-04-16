@@ -1,0 +1,13 @@
+ranks 4
+owner 0 0
+owner 1 0
+owner 2 0
+owner 3 1
+owner 4 1
+owner 5 1
+owner 6 2
+owner 7 2
+owner 8 2
+owner 9 3
+owner 10 3
+owner 11 3

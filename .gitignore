@@ -19,12 +19,17 @@ CMakeCache.txt
 CMakeFiles/
 CMakeScripts/
 Testing/
-Makefile
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
 _deps
+
+# Keep the hand-written Makefile, but ignore locally built executables
+/graph_export
+/partition_graph
+/ngs_mpi
+/ngs_tests
 
 # CLion
 .idea/**/workspace.xml
